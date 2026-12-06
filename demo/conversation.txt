@@ -1,0 +1,9 @@
+# Zara Emotional Support Chatbot: scripted demo conversation
+# Self-reported feeling before: 3 out of 10
+# Self-reported feeling after: 6 out of 10
+# Note: the before and after feelings are scripted lines in this demo
+# file, one scripted run, not a measured result.
+I feel terrible today. Everything is going wrong and I feel hopeless.
+I went to the store and bought milk and bread.
+I am grateful for my friends and I feel hopeful about tomorrow.
+bye
